@@ -1,0 +1,88 @@
+{
+  "name": "manuext",
+  "displayName": "manuext",
+  "description": "manuel",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "manuext.helloWorld",
+        "title": "Hello World"
+      },
+      {
+      "command": "myExtension.toggleMyVar",
+      "title": "Toggle MyVar"
+      },
+      {
+      "command": "myExtension.insertBasedOnMyVar",
+      "title": "Insertar según myvar"
+      }
+      ,
+      {
+      "command": "myExtension.handleOKey",
+      "title": "Insertar o o simular backspace"
+    },{
+      "command": "myExtension.handleRKey",
+      "title": "Insertar r o simular Enter"
+    },
+    {
+      "command": "myExtension.handleQKey",
+      "title": "Insertar q o guardar archivo"
+    }
+    ],
+    "keybindings": [
+    {
+      "key": ";",
+      "command": "myExtension.toggleMyVar",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "n",
+      "command": "myExtension.insertBasedOnMyVar",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "o",
+      "command": "myExtension.handleOKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "r",
+      "command": "myExtension.handleRKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "q",
+      "command": "myExtension.handleQKey",
+      "when": "editorTextFocus"
+    }
+  ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.101.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "20.x",
+    "@typescript-eslint/eslint-plugin": "^8.31.1",
+    "@typescript-eslint/parser": "^8.31.1",
+    "eslint": "^9.25.1",
+    "typescript": "^5.8.3",
+    "@vscode/test-cli": "^0.0.10",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
