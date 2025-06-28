@@ -1,0 +1,178 @@
+{
+  "name": "manuext",
+  "displayName": "manuext",
+  "description": "manuel",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "manuext.helloWorld",
+        "title": "Hello World"
+      },
+      {
+      "command": "myExtension.toggleMyVar",
+      "title": "Toggle MyVar"
+      },
+      {
+      "command": "myExtension.handleJKey",
+      "title": "Insertar según myvar"
+      }
+      ,
+      {
+      "command": "myExtension.handle1Key",
+      "title": "Insertar o o simular backspace"
+    },{
+      "command": "myExtension.handleKKey",
+      "title": "Insertar r o simular Enter"
+    },
+    {
+      "command": "myExtension.handleLKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleHKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleDKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleAKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleSKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleMKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handlePKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleOKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleQKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleWKey",
+      "title": "Insertar q o guardar archivo"
+    },
+    {
+      "command": "myExtension.handleEKey",
+      "title": "Insertar q o guardar archivo"
+    }
+    ],
+    "keybindings": [
+    {
+      "key": ";",
+      "command": "myExtension.toggleMyVar",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "j",
+      "command": "myExtension.handleJKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "'",
+      "command": "myExtension.handle1Key",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "k",
+      "command": "myExtension.handleKKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "l",
+      "command": "myExtension.handleLKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "h",
+      "command": "myExtension.handleHKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "d",
+      "command": "myExtension.handleDKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "a",
+      "command": "myExtension.handleAKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "s",
+      "command": "myExtension.handleSKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "m",
+      "command": "myExtension.handleMKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "p",
+      "command": "myExtension.handlePKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "o",
+      "command": "myExtension.handleOKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "q",
+      "command": "myExtension.handleQKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "w",
+      "command": "myExtension.handleWKey",
+      "when": "editorTextFocus"
+    },
+    {
+      "key": "e",
+      "command": "myExtension.handleEKey",
+      "when": "editorTextFocus"
+    }
+  ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.101.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "20.x",
+    "@typescript-eslint/eslint-plugin": "^8.31.1",
+    "@typescript-eslint/parser": "^8.31.1",
+    "eslint": "^9.25.1",
+    "typescript": "^5.8.3",
+    "@vscode/test-cli": "^0.0.10",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
